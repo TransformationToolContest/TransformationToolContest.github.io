@@ -1,14 +1,12 @@
 ---
 title: Solutions
-menus:
-- main
 ---
 
 ### Solutions to Families to Persons (revisited 2026 edition)
 
 The Families to Persons case is about concurrent synchronization of heterogeneous models, it is an extension of the [2017 Families to persons case](2017/solutions_familiesToPersons.html).
 
-- Paper: [The Families to Persons Case — Revisited](/STAF_2026_paper_35.pdf)
+- Paper: [The Families to Persons Case — Revisited](/STAF_2026_paper_35-3.pdf)
 - GitHub repository: [https://github.com/eMoflon/benchmarx](https://github.com/eMoflon/benchmarx)
 - Issue Tracker: [https://github.com/eMoflon/benchmarx/issues](https://github.com/eMoflon/benchmarx/issues)
 

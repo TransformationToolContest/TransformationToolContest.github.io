@@ -1,0 +1,1249 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Transformation Tool Contest</title><link>/</link><description>Recent content on Transformation Tool Contest</description><generator>Hugo</generator><language>en</language><atom:link href="/index.xml" rel="self" type="application/rss+xml"/><item><title>Aims and Scope</title><link>/aims_and_scope/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/aims_and_scope/</guid><description>&lt;h3 id="motivation"&gt;Motivation&lt;/h3&gt;
+&lt;p&gt;Transformations of structured data such as relational data, abstract
+syntax trees and high-level graph-based models are cross-disciplinary at
+the heart of a wide range of applications. The success of transformation
+approaches heavily depends on the availability of expressive and
+efficient tools. Currently, a large variety of tools exist for different
+transformation approaches. However, for potential users, working in
+application domains where transformation techniques may be useful, it is
+difficult to select the right tool for their purpose. Moreover, even for
+most of the tool experts it is true that they know about one or two
+tools but little about others. Finally, the tool developers themselves
+can also be inspired by a more detailed understanding of related
+approaches.&lt;/p&gt;</description></item><item><title>Call for Cases</title><link>/cfc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/cfc/</guid><description>&lt;h3 id="what-is-this-about"&gt;What is this about?&lt;/h3&gt;
+&lt;p&gt;Transformations of structured data such as relational data, abstract
+syntax trees, graphs and high-level software models are at the heart of
+a wide range of applications, including but not limited to the
+development of low-code platforms. Their success heavily depends on the
+availability of powerful and easy-to-use tools. There is an increasingly
+large number of transformation tools that follow many different
+approaches, and this creates challenges for the community at large.
+Users and tool experts may have missed a recent development in the area,
+and they may not use the best tool for the job. Tool developers may wish
+to compare their tool against others, but risk the threat to validity
+that they may not be using the other tools to their full extent.&lt;/p&gt;</description></item><item><title>Call for Papers</title><link>/cfp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/cfp/</guid><description>&lt;p&gt;The 2026 Transformation Tool Contest (TTC) seeks your own spins of four
+interesting model transformation problems. The deadline for solution
+descriptions is &lt;strong&gt;April 14&lt;/strong&gt;, immediately followed by a round of
+open peer reviewing. As in previous editions, solution descriptions will
+be published in a post-proceedings volume, and lead to continued
+collaboration for producing a per-case journal article.&lt;/p&gt;
+&lt;h3 id="about-ttc"&gt;About TTC&lt;/h3&gt;
+&lt;p&gt;The aim of this event is to compare the expressiveness, the usability
+and the performance of graph, model and program transformation tools
+along a number of selected case studies. A deeper understanding of the
+relative merits of different tool features will help to further improve
+transformation tools and to indicate open problems.&lt;/p&gt;</description></item><item><title>Cases Overview</title><link>/cases/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/cases/</guid><description>&lt;p&gt;Over the past years, many authors have contributed case studies for the
+TTC, creating a set of community-established benchmarks for model
+transformation tools. The following table provides an overview.&lt;/p&gt;
+
+
+
+&lt;table
+ 
+ class='table '
+
+ 
+ title=''
+ aria-label=''
+&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+
+ &lt;th
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+ data-th_x='0'
+ data-th_id='benchmark'
+ &gt;Benchmark&lt;/th&gt;
+
+ &lt;th
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+ data-th_x='1'
+ data-th_id='year'
+ &gt;Year&lt;/th&gt;
+
+ &lt;th
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+ data-th_x='2'
+ data-th_id='domain'
+ &gt;Domain&lt;/th&gt;
+
+ &lt;th
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+ data-th_x='3'
+ data-th_id='topics'
+ &gt;Topic&lt;/th&gt;
+
+ &lt;th
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+ data-th_x='4'
+ data-th_id='evaluation'
+ &gt;Evaluation Criteria&lt;/th&gt;&lt;/tr&gt;
+ &lt;/thead&gt;&lt;tbody&gt;
+ &lt;tr
+ 
+ data-tr_y='0'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2014/solutions_fixml.html"&gt;FIXML to Java, C# and C++&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2014&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;finance&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='1'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2015/solutions_train.html"&gt;Train Benchmark&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2015&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;railway&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='2'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2016/solutions_cra.html"&gt;Class Responsibility Assignment&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2016&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;software engineering&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;search-based optimization&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;quality of results&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='3'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2016/livecontest.html"&gt;Dataflow&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2016&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;software engineering&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;transformation&lt;/li&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='4'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2017/solutions_smartGrid.html"&gt;Smart Grids&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2017&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;smart grids&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;transformation&lt;/li&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='5'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2017/solutions_familiesToPersons.html"&gt;Families to Persons&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2017&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;example&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;bidirectional transformation&lt;/li&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='6'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2017/solutions_stateElimination.html"&gt;State Elimination&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2017&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;software engineering&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;destructive transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='7'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2017/solutions_livecontest.html"&gt;Transformation Reuse&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2017&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;software engineering&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;reuse&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;li&gt;reuse&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='8'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2018/solutions_qualityBased.html"&gt;Quality-based Software Selection and Hardware-Mapping&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2018&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;systems engineering&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;search-based optimization&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;li&gt;quality of results&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='9'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2018/solutions_liveContest.html"&gt;Social Media&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2018&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;social media&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='10'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2019/solutions_tt2bdd.html"&gt;Truth tables to BDD&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2019&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;example&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;open to any research direction&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='11'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2019/solutions_liveContest.html"&gt;BibtexXML to Docbook&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2019&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;example&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;bidirectional transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='12'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2020/solutions_roundtrip.html"&gt;Roundtrip&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2020&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;versioning&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;bidirectional transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;reuse&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='13'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2021/solutions_iworkflows.html"&gt;Incremental Workflows&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2021&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;lab automation&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='14'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2021/solutions_ocl2psql.html"&gt;OCL2PSQL&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2021&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;database queries&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;li&gt;quality of results&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='15'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2023/solutions_containers.html"&gt;Containers to MiniYAML&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2023&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;deployment&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;bidirectional transformation&lt;/li&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='16'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2023/solutions_kmehr.html"&gt;KMEHR to FHIR&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2023&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;healthcare&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;bidirectional transformation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;runtime&lt;/li&gt;&lt;li&gt;scalability&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='17'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="/2023/solutions_class2rel.html"&gt;Incremental Class into Relational&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2023&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;example&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;conciseness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr
+ 
+ data-tr_y='18'
+ &gt;
+ &lt;td
+ 
+ title='the Name and link to the benchmark'
+ aria-label='the Name and link to the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='0'
+ data-td_id='benchmark'&gt;&lt;a href="https://github.com/TransformationToolContest/ttc2025-live"&gt;Universal Variability to Dot&lt;/a&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The year in which the benchmark was originally published'
+ aria-label='The year in which the benchmark was originally published'
+
+ 
+ class=''
+
+ 
+ data-td_x='1'
+ data-td_id='year'&gt;2025&lt;/td&gt;
+ &lt;td
+ 
+ title='The domain of the benchmark'
+ aria-label='The domain of the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='2'
+ data-td_id='domain'&gt;variability&lt;/td&gt;
+ &lt;td
+ 
+ title='The technical discipline executed by the benchmark'
+ aria-label='The technical discipline executed by the benchmark'
+
+ 
+ class=''
+
+ 
+ data-td_x='3'
+ data-td_id='topics'&gt;&lt;ul&gt;&lt;li&gt;parsing&lt;/li&gt;&lt;li&gt;incremental change propagation&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;
+ &lt;td
+ 
+ title='The evaluation criteria'
+ aria-label='The evaluation criteria'
+
+ 
+ class=''
+
+ 
+ data-td_x='4'
+ data-td_id='evaluation'&gt;&lt;ul&gt;&lt;li&gt;understandability&lt;/li&gt;&lt;li&gt;maintainability&lt;/li&gt;&lt;li&gt;correctness&lt;/li&gt;&lt;li&gt;initial runtime&lt;/li&gt;&lt;li&gt;change propagation time&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</description></item><item><title>People</title><link>/people/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/people/</guid><description>&lt;h3 id="programme-committee"&gt;Programme Committee&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Artur Boronat&lt;br&gt;
+&lt;em&gt;University of Leicester, United Kingdom&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Thomas Buchmann&lt;br&gt;
+&lt;em&gt;Hof University of Applied Sciences, Germany&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Mickael Clavreul&lt;br&gt;
+&lt;em&gt;ESEO, LUNAM University, France&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Máté	Földiák&lt;br&gt;
+&lt;em&gt;Linköping University&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Kevin Lano&lt;br&gt;
+&lt;em&gt;King's College London, United Kingdom&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Alexander	Lüpges&lt;br&gt;
+&lt;em&gt;RWTH Aachen, Germany&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Shekoufeh Rahimi&lt;br&gt;
+&lt;em&gt;University of Roehampton, United Kingdom&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="steering-committee"&gt;Steering Committee&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Hubert Garavel&lt;br&gt;
+&lt;em&gt;INRIA, France&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Reiko Heckel&lt;br&gt;
+&lt;em&gt;University of Leicester, UK&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Dimitris Kolovos&lt;br&gt;
+&lt;em&gt;University of York, UK&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Juan de Lara&lt;br&gt;
+&lt;em&gt;Universidad Autónoma de Madrid, Spain&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Davide di Ruscio&lt;br&gt;
+&lt;em&gt;University of L'Aquila, Italy&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Manuel Wimmer&lt;br&gt;
+&lt;em&gt;TU Wien, Austria&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Steffen Zschaler&lt;br&gt;
+&lt;em&gt;King's College London, UK&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="organizing-committee"&gt;Organizing Committee&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://sandragreiner.github.io/"&gt;Sandra Greiner&lt;/a&gt;&lt;br&gt;
+&lt;em&gt;University of Southern Denmark, Denmark&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.hs-rm.de/de/hochschule/personen/hinkel-georg"&gt;Georg Hinkel&lt;/a&gt;&lt;br&gt;
+&lt;em&gt;RheinMain University of Applied Sciences and Arts, Germany&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://theo.lecalvar.fr/"&gt;Théo Le Calvar&lt;/a&gt;&lt;br&gt;
+&lt;em&gt;IMT Atlantique, Nantes, France&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Solutions</title><link>/solutions_f2p/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/solutions_f2p/</guid><description>&lt;h3 id="solutions-to-families-to-persons-revisited-2026-edition"&gt;Solutions to Families to Persons (revisited 2026 edition)&lt;/h3&gt;
+&lt;p&gt;The Families to Persons case is about concurrent synchronization of heterogeneous models, it is an extension of the &lt;a href="2017/solutions_familiesToPersons.html"&gt;2017 Families to persons case&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Paper: &lt;a href="/STAF_2026_paper_35-3.pdf"&gt;The Families to Persons Case — Revisited&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub repository: &lt;a href="https://github.com/eMoflon/benchmarx"&gt;https://github.com/eMoflon/benchmarx&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Issue Tracker: &lt;a href="https://github.com/eMoflon/benchmarx/issues"&gt;https://github.com/eMoflon/benchmarx/issues&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The following solutions have been submitted:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/STAF_2026_paper_110.pdf"&gt;The Families to Persons Case Revisited: A BXtendDSL Solution with Concurrent Model Synchronization&lt;/a&gt; by Thomas Buchmann&lt;/li&gt;
+&lt;li&gt;&lt;a href="/STAF_2026_paper_118.pdf"&gt;Handling Conflicting Changes in the Families to Persons Case with Synchronization Blocks&lt;/a&gt; by Georg Hinkel&lt;/li&gt;
+&lt;li&gt;&lt;a href="/STAF_2026_paper_119.pdf"&gt;Let the Agent Sync: LLM-Driven Code Generation for the Families to Persons Case&lt;/a&gt; by Thomas Buchmann&lt;/li&gt;
+&lt;li&gt;&lt;a href="/STAF_2026_paper_139.pdf"&gt;The BCerT Solution for Bidirectional Model-Driven Transformation&lt;/a&gt; by Akram Idani&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

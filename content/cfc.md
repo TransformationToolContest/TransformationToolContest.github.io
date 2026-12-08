@@ -43,8 +43,8 @@ More information about what to consider in a case can be found below.
 
 ### Case submission
 
-By **29th January 2026**, please submit your case description in PDF format
-through [EasyChair](https://easychair.org/conferences/?conf=staf2026). A
+By **TBA**, please submit your case description in PDF format
+through [TBA](https://easychair.org/conferences/?conf=). A
 previous expression of interest is not a requirement to submit a case
 but we encourage authors of cases to contact the TTC organizers early.
 The case description should include a URL to a source code repository

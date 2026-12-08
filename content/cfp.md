@@ -1,7 +1,5 @@
 ---
 title: Call for Papers
-menus:
- - main
 ---
 
 The 2026 Transformation Tool Contest (TTC) seeks your own spins of four
@@ -35,9 +33,8 @@ The following case studies have been selected:
 
 - [Program abstraction by transformation: Abstraction of Visual Basic to
   UML](/2023/TTC_2023_paper_1.pdf) ([Resources](https://doi.org/10.5281/zenodo.7801435)).
-- [The Families to Persons Case --- Revisited](/2026/STAF_2026_paper_35-3.pdf) ([Resources](https://github.com/eMoflon/benchmarx/tree/main/examples/familiestopersons-ttc2026))
-- [Any of the older cases (see below)](/cases/)
-
+- [The Families to Persons Case --- Revisited](/STAF_2026_paper_35-3.pdf) ([Resources](https://github.com/eMoflon/benchmarx/tree/main/examples/familiestopersons-ttc2026))
+- [Any of the older cases (see below)](/cases
 The case description, supporting resources, and discussion between
 solution developers are hosted at the source code repositories linked to
 above.
@@ -52,7 +49,7 @@ explored at the [TTC 2021
 website](/2021/).
 
 Solutions should be submitted via
-[Easychair](https://easychair.org/conferences/?conf=staf2026) by **April 14**. Before the same deadline, each case study solution (tool, project files, documentation) should be made available for review and
+[TBA](https://easychair.org/conferences/?conf=) by **TBA**. Before the same deadline, each case study solution (tool, project files, documentation) should be made available for review and
 demonstration via a public version control repository (e.g. on Github or
 Bitbucket). [Docker Hub](https://hub.docker.com/) images would be highly
 appreciated as well. The paper describing the solution should be in the CEURart LaTeX document class

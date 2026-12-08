@@ -242,7 +242,7 @@ tables:
           - initial runtime
           - change propagation time
       - benchmark: '[Universal Variability to Dot](https://github.com/TransformationToolContest/ttc2025-live)'
-        year: 2025
+        year: '2025'
         domain: variability
         topics:
           - parsing
@@ -253,7 +253,21 @@ tables:
           - correctness
           - initial runtime
           - change propagation time
-
+      - benchmark: '[Families to Persons -- Revisited](https://github.com/eMoflon/benchmarx/tree/main/examples/familiestopersons-ttc2026)'
+        year: '2026'
+        domain: example
+        topics:
+          - bidirectional transformation
+          - incremental change propagation
+          - concurrent changes
+        evaluation:
+          - understandability
+          - maintainability
+          - correctness
+          - conciseness
+          - initial runtime
+          - change propagation time
+          - scalability
 ---
 
 Over the past years, many authors have contributed case studies for the
